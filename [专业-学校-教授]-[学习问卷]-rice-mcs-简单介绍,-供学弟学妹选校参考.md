@@ -1,0 +1,1 @@
+[[专业/学校/教授] [学习问卷] rice mcs 简单介绍, 供学弟学妹选校参考](https://www.1point3acres.com/bbs/thread-606074-1-1.html)
